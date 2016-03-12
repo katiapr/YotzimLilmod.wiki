@@ -1,5 +1,5 @@
-###Team Page
+#Team Page
 
-#Team Members
+###Team Members
 
 * Katia Prigon | [katiapr] (https://github.com/katiapr)
