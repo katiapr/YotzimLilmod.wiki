@@ -1,22 +1,19 @@
 # Team Page
 
 ## Team Members
-<a href="https://github.com/torvalds">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
-<a href="https://github.com/douglascrockford">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
-<a href="https://github.com/jeresig">
-<img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
-<a href="https://github.com/schacon">
-<img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
-<a href="https://github.com/jlord">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
+
+* Katia Prigon - [katiapr] (https://github.com/katiapr)
+* Elad Saadia  - [saadiaelad] (https://github.com/saadiaelad) 
+* Lee Biton    - [Lee-Bit] (https://github.com/Lee-Bit)
+* Tomer Yemini - [tyemini] (https://github.com/tyemini)
+* Maien Rhmain - [maienab] (https://github.com/maienab)
+* Shimri Peretz - [shimriper] (https://github.com/shimriper)
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 4 man and 2 women, various nationalities, ages and knowlege
 
 ## Client
-
+Our client is New Spirit- [Yotzim Lilmod] (http://new-spirit.org.il/%D7%99%D7%95%D7%A6%D7%90%D7%99%D7%9D-%D7%9C%D7%9C%D7%9E%D7%95%D7%93/)
 ### Other stakeholders in the project
 - Course team
 
