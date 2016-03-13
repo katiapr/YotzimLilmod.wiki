@@ -3,7 +3,6 @@
 ### Process
 Our team is going to develop a Web app to organization "New Spirit" to their project "Yotzim Lilmod".<br/>
 
-[hackers](https://vimeo.com/110554082) 
 
 ### Initial Feature List
 Our Web app will synchronize between three "end users"<br/>
