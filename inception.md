@@ -10,9 +10,14 @@ Our Web app will synchronize between three "end users"<br/>
  * Coordinators
  * Volunteers
  * Scholars
-Every one of them will has different permitions.
-### Initial Planning
+Every one of them will has different permissions.
 
+### Initial Planning
+ * Coordinators  Meeting.
+ * Make a Document of Requirements.
+ * OOD of the system.
+ * To be Continued
+ 
 ### Risk Management
 
 |   | Risk | Severity | Response |
@@ -24,10 +29,13 @@ Every one of them will has different permitions.
 ## Development
 
 ### Tools
+Visual Studio & MySQL
 
 ### Deployment
+Azure servers
 
 ### Version Control
+Github
 
 ### Coding Convention
 
