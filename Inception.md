@@ -15,7 +15,6 @@ Every one of them will has different permissions.
  * Coordinators  Meeting.
  * Make a Document of Requirements.
  * OOD of the system.
- * To be Continued
  
 ### Risk Management
 
