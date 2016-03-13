@@ -18,7 +18,7 @@ This project is developed as part of the requirements for a [software engineerin
 [![Gitter](https://badges.gitter.im/RoiZundak/madeJLM-Company.svg)](https://gitter.im/RoiZundak/madeJLM-Company?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 ##Contact Us
-[![Gitter](https://badges.gitter.im/katiapr/YotzimLilmod.svg)](https://gitter.im/katiapr/YotzimLilmod?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+[![Gitter](https://badges.gitter.im/katiapr/OutToLearn.svg)](https://gitter.im/katiapr/OutToLearn?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 ## [Issue Board](https://huboard.com/robi-y/seproject-team-template#/)
 
