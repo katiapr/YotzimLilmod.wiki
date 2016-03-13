@@ -1,20 +1,24 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+Our team is going to develop a Web app to organization "New Spirit" to their project "Yotzim Lilmod".<br/>
+
+[hackers](https://vimeo.com/110554082) 
 
 ### Initial Feature List
-
-0.
-
+Our Web app will synchronize between three "end users"<br/>
+ * Coordinators
+ * Volunteers
+ * Scholars
+Every one of them will has different permitions.
 ### Initial Planning
 
 ### Risk Management
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 1 | Resources | High | Not enough logistic resources |
+| 2 | Not enough time | Medium | We have only one semester<br/>till the end of the project |
 | 3 | New Team | Low | Diversity will help us overcome problems |
 
 ## Development
