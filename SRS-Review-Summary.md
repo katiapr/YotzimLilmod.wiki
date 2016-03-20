@@ -1,4 +1,6 @@
-Please read our SRS [here]:(https://github.com/katiapr/YotzimLilmod/blob/master/srs-out-to-learn.docx)
+Please read our SRS [here]
+
+[here]:https://github.com/katiapr/YotzimLilmod/blob/master/srs-out-to-learn.docx
 
 | # | Issue |
 |---|-------|
