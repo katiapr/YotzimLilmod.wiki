@@ -1,6 +1,4 @@
-The SRS review summary should contain the following:
-* Project name.
-* Problems that came up with the SRS itself
+Please read our SRS [here]:(https://github.com/katiapr/YotzimLilmod/blob/master/srs-out-to-learn.docx)
 
 | # | Issue |
 |---|-------|
