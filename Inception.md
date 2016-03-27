@@ -35,6 +35,10 @@ Azure servers
 ### Version Control
 Github
 
+### Persistence
+We will save all of the information on an SQL Database.
+The tables format and their relationship, are described in our CRC diagram.
+
 ### Coding Convention
 
 ### Initial Architecture
