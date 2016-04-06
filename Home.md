@@ -22,13 +22,13 @@ This project is developed as part of the requirements for a [software engineerin
 
 Please visit our wiki for furthur project info: 
 
-### [User Manual](https://github.com/katiapr/YotzimLilmod/wiki/user-manual) (empty)
+### [User Manual](https://github.com/katiapr/YotzimLilmod/wiki/user-manual) (not complete)
 
-### [Team Page](../../wiki/team)
+### [Team Page](https://github.com/katiapr/YotzimLilmod/wiki/Team)
 
 ### Project Documents
 - [Project Idea](docs/idea.pdf) ([Presentation](docs/idea-slides.pdf))
-- [Project Inception](../../wiki/inception)
+- [Project Inception](https://github.com/katiapr/YotzimLilmod/wiki/Inception)
 - [Software Requirements Specification](../../wiki/srs)
 - [Software Design Specification](../../wiki/sds)
 
