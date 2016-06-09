@@ -16,6 +16,5 @@
 #Tasks Status
 
 * Everything is done for this iteration 
-***
 
-[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+%22)
+#[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+%22)
