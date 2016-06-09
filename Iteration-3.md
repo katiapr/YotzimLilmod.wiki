@@ -20,5 +20,11 @@
 
 ##Basic View
 
+#Login
+![Login](https://i.imgsafe.org/9a393a5d2f.png)
 
-![Login](https://i.imgsafe.org/9a3016b5f8.png)
+#Teachers After Login
+![Teachers](https://i.imgsafe.org/9a3016b5f8.png)
+
+#Coordinators After Login
+![Coordinators](https://i.imgsafe.org/9a35d759b4.png)
