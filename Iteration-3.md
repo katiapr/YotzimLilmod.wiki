@@ -18,13 +18,13 @@
 
 #[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
 
-##Basic View
+#Basic View
 
-#Login
+###Login
 ![Login](https://i.imgsafe.org/9a393a5d2f.png)
 
-#Teachers After Login
+###Teachers After Login
 ![Teachers](https://i.imgsafe.org/9a3016b5f8.png)
 
-#Coordinators After Login
+###Coordinators After Login
 ![Coordinators](https://i.imgsafe.org/9a35d759b4.png)
