@@ -1,4 +1,3 @@
-# SDS - Software Design Specification
 
 ## Document Goals
 
