@@ -11,7 +11,7 @@ Easy Managment of a big data of teachers and students
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
-| 1 | temp |
+
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
