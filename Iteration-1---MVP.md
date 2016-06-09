@@ -1,10 +1,23 @@
 ## Iteration 1 - MVP
 
-in this iteration we will make a minimal web application for the project:
-  1. coordinator and teacher could make a log in to the system.
-  2. teachers could send their hours.
-  3. make DataBase from the exists information.
+#Iteration Goals
 
-## issues of Iteration 1
+* Installing MySQL 
+* Create the C# connector 
+* Basic tables for the Database
+* Basic Stored Procedures(SP) to get data from the tables
+* Installing references for Visual Studio 
 
-[our issues for this iteration](https://github.com/katiapr/YotzimLilmod/milestones/Iteration%201%20-%20MVP)
+
+#Iteration Results
+
+* There were problems with references and Framework that needed updating and another installations.
+* Connector works perfect
+* Tables and SP done 
+
+#Iteration Tasks
+
+* After Debugging the basic system works perfectly.
+* Everything done at time but this report.
+
+[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+-+MVP%22)
