@@ -20,4 +20,9 @@
 * After Debugging the basic system works perfectly.
 * Everything done at time but this report.
 
-[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+-+MVP%22)
+#[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+-+MVP%22)
+
+#Testing
+
+* End-to-end testing between the Database and Interface
+* Testing of table creation and SP in MySQL 
