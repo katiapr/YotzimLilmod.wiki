@@ -2,7 +2,11 @@
 ## Document Goals
 
 ### Main Product Features
-Easy Managment of a big data of teachers and students 
+Easy Management of a big data of teachers and students.
+Create easy connections between coordinators and teachers.
+Easy way to stay up to date about teachers hours.
+Easy way to get important reports and download them.
+
 ## UML Diagrams
 #Login Diagram
 ![LoginDiagram](https://i.imgsafe.org/9b4ba30476.jpg)
