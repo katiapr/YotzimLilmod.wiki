@@ -8,23 +8,21 @@
 * Easy way to get important reports and download them.
 
 ## UML Diagrams
-#Login Diagram
-![LoginDiagram](https://i.imgsafe.org/9b4ba30476.jpg)
+
 #Flow of the system
 ![Flow](https://i.imgsafe.org/9aad17e595.jpg)
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
 
-### Behaviour : Sequence and/or State Diagrams
+### Behavior : Sequence and/or State Diagrams
+#Login Diagram
+![LoginDiagram](https://i.imgsafe.org/9b4ba30476.jpg)
 
 ### Persistence
-
-### Non-functional Requirements
+Website (UI) - Our website based on MySQL database, all of functionality on database
+implements in MySQL SP (Stored Procedures) and connect to the web by connector in C#.
+The API is the controller that get all data from the UI and validates it before sending to the DAL (Data Access Layer). 
 
 ### Initial Test Plan
-
-## Related Documentation
-- [Risk Management](./inception#risk-management)
-- [[user manual]]
-- [[SDS Review Summary]]
+Finish the System a month before to let the organization test it.
