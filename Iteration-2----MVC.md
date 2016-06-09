@@ -29,3 +29,6 @@
 
 ###Coordinators After Login
 ![Coordinators](https://i.imgsafe.org/9a35d759b4.png)
+
+#Login Sequence Diagram
+![LoginDiagram](https://i.imgsafe.org/9b4ba30476.jpg)
