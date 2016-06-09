@@ -5,7 +5,10 @@
 ### Main Product Features
 
 ## UML Diagrams
-
+#Login Diagram
+![LoginDiagram](https://i.imgsafe.org/9b4ba30476.jpg)
+#Flow of the system
+![Flow](https://i.imgsafe.org/9aad17e595.jpg)(https://i.imgsafe.org/9aad17e595.jpg)
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
