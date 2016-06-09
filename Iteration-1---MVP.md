@@ -26,3 +26,5 @@
 
 * End-to-end testing between the Database and Interface
 * Testing of table creation and SP in MySQL 
+
+#[Flow](https://i.imgsafe.org/9aad17e595.jpg)
