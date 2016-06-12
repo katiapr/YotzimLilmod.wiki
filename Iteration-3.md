@@ -18,3 +18,10 @@
 
 #[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
 
+
+#Teacher Login
+
+##Change Details
+![Change](https://i.imgsafe.org/d72aaed2c8.png)
+##Update hours report
+![report](https://i.imgsafe.org/d72ada21d4.png)
