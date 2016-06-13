@@ -15,7 +15,7 @@ This project is developed as part of the requirements for a [software engineerin
 ##Contact Us
 [![Gitter](https://badges.gitter.im/katiapr/YotzimLilmod.svg)](https://gitter.im/katiapr/YotzimLilmod?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge)
 
-## [Issue Board](https://huboard.com/robi-y/seproject-team-template#/)
+## [Issue Board](https://github.com/katiapr/YotzimLilmod/issues)
 
 Please visit our wiki for furthur project info: 
 
@@ -26,8 +26,8 @@ Please visit our wiki for furthur project info:
 ### Project Documents
 - [Project Idea](docs/idea.pdf) ([Presentation](docs/idea-slides.pdf))
 - [Project Inception](https://github.com/katiapr/YotzimLilmod/wiki/Inception)
-- [Software Requirements Specification](../../wiki/srs)
-- [Software Design Specification](../../wiki/sds)
+- [Software Requirements Specification](https://github.com/katiapr/YotzimLilmod/wiki/SRS-Review-Summary)
+- [Software Design Specification](https://github.com/katiapr/YotzimLilmod/wiki/SDS)
 
 ### Iteration Pages
 - [Iteration 0 - ZFR](https://github.com/katiapr/YotzimLilmod/wiki/ZFR)
