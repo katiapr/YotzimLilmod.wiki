@@ -24,7 +24,7 @@ Please visit our wiki for furthur project info:
 ### [Team Page](https://github.com/katiapr/YotzimLilmod/wiki/Team)
 
 ### Project Documents
-- [Project Idea](docs/idea.pdf) ([Presentation](docs/idea-slides.pdf))
+- [Project Idea](https://github.com/katiapr/YotzimLilmod/blob/master/project%20idea.docx?raw=true) ([Presentation](docs/idea-slides.pdf))
 - [Project Inception](https://github.com/katiapr/YotzimLilmod/wiki/Inception)
 - [Software Requirements Specification](https://github.com/katiapr/YotzimLilmod/wiki/SRS-Review-Summary)
 - [Software Design Specification](https://github.com/katiapr/YotzimLilmod/wiki/SDS)
