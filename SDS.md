@@ -44,8 +44,10 @@ The API is the controller that get all data from the UI and validates it before 
 ### DB Test Plan: 
 * Add, delete, and update data.
 * Interfacing system.
+
 ### Login Test Plan:
 * Identifying permissions.
+
 ### Management Test Plan:
 * Assigning students by teachers and coordinators.
 * Creating, viewing and Update Report hours.
