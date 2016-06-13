@@ -9,7 +9,7 @@
 
 
 ## Team Diversity
-We are 4 man and 2 women, various nationalities, ages and knowlege
+We are 2 men and 2 women, various nationalities, ages and knowledge
 
 ## Client
 Our client is New Spirit- [Yotzim Lilmod] (http://new-spirit.org.il/%D7%99%D7%95%D7%A6%D7%90%D7%99%D7%9D-%D7%9C%D7%9C%D7%9E%D7%95%D7%93/)
