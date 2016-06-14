@@ -30,5 +30,6 @@
 #Flow
 ![Flow](https://i.imgsafe.org/9aad17e595.jpg)(https://i.imgsafe.org/9aad17e595.jpg)
 
-#next iteration
+#Next iteration
+You can read our next iteration here:
 [iteration 2 - MVC](https://github.com/katiapr/YotzimLilmod/wiki/Iteration-2----MVC)
