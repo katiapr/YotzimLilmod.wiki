@@ -7,7 +7,6 @@
 * Teachers List - all data for each teacher - for coordinator using.
 * Sorting this lists  - by city and courses.
 * Each teacher can update his hours report and his details.
-* 'ToDo' list for each coordinator.
 * Each coordinator can register teacher and insert new student to the system.
 * Each coordinator can scheduling between teacher and student by their areas and courses.
 * Each coordinator can always see each teacher's (scholarship) hours status. 
@@ -30,7 +29,18 @@
 
 ##Create a TeacherAccount
 ![newAccount](https://i.imgsafe.org/d9ecc8478b.png)
+e
+#Testing
 
+### DB Test:
+* Add, remove and update data, from students and teachers tables.
+* Create a hours report and update it.
+
+### Functionality Test:
+* Permissions test- only coordinator could insert a new student or teacher.
+* Assigning students to teachers.
+* Hours report from coordinator point view- get a snapshot of a teacher's hours status.
+ 
 #Next iteration
 You can read our next iteration here: 
 [iteration 4](https://github.com/katiapr/YotzimLilmod/wiki/Iteration-4)
