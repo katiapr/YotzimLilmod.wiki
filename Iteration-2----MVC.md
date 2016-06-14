@@ -33,5 +33,6 @@
 #Login Sequence Diagram
 ![LoginDiagram](https://i.imgsafe.org/9b4ba30476.jpg)
 
-#next iteration
+#Next iteration
+You can read our next iteration here :
 [iteration 3](https://github.com/katiapr/YotzimLilmod/wiki/Iteration-3)
