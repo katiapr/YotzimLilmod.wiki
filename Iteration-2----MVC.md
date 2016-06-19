@@ -17,6 +17,12 @@
 
 * Everything is done for this iteration 
 
+
+### Functionality Test:
+* Check the Flow from View to Controller and back.
+* Create different types of models to check the view of the system
+* Create and Fill objects and check the right data in Entities and Models.
+
 #[Issues](https://github.com/katiapr/YotzimLilmod/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+%22)
 
 #Basic View
