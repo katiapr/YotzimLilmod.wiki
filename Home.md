@@ -28,7 +28,7 @@ Please visit our wiki for furthur project info:
 - [Project Inception](https://github.com/katiapr/YotzimLilmod/wiki/Inception)
 - [Software Requirements Specification](https://github.com/katiapr/YotzimLilmod/wiki/SRS-Review-Summary)
 - [Software Design Specification](https://github.com/katiapr/YotzimLilmod/wiki/SDS)
-- [project summary](https://github.com/katiapr/YotzimLilmod/blob/master/final%20presentation.pptx?raw=true)([presentation](https://github.com/katiapr/YotzimLilmod/wiki/project-summary))
+- [project summary ](https://github.com/katiapr/YotzimLilmod/blob/master/final%20presentation.pptx?raw=true)([Presentation](https://github.com/katiapr/YotzimLilmod/wiki/project-summary))
 
 ### Iteration Pages
 - [Iteration 0 - ZFR](https://github.com/katiapr/YotzimLilmod/wiki/ZFR)
